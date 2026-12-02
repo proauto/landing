@@ -295,6 +295,23 @@ export function ProductComponent() {
                         </div>
                     </div>
                 </div>
+                <div class="product-box" id="taxaitest-box">
+                    <img src="/assets/service_taxaitest.png" alt="세무 AI 테스트" class="product-box-bg" style="aspect-ratio:1280/316;object-fit:cover;object-position:center 27%">
+                    <div class="product-content">
+                        <div class="product-title">세무 AI 테스트</div>
+                        <div class="product-subtitle">[AI와 함께 상속세 사건을 풀어 보는 세무능력 테스트]</div>
+                        <div class="product-description">
+                            의뢰인과 1:1 대화로 시작하고, 대화가 진행되면 관련 인물이 대화방에 들어옵니다.<br>
+                            인물은 구체적으로 물어야 답합니다. 서류 이름·항목을 짚어 물으세요.<br>
+                            15분 안에 상속세와 상속인별 납부액을 계산하세요.
+                        </div>
+                        <div class="product-buttons">
+                            <a href="https://taxaitest.previtlab.com/?utm_source=brand-site&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer" class="product-button" aria-label="세무 AI 테스트 열기">
+                                <img src="/assets/product_internet.png" alt="Internet">
+                            </a>
+                        </div>
+                    </div>
+                </div>
                 <div class="product-box" id="kongkong-box">
                     <img src="/assets/service_kongkong.webp" alt="콩콩파킹" class="product-box-bg" style="aspect-ratio:1280/316;object-fit:cover;object-position:center">
                     <div class="product-content">
