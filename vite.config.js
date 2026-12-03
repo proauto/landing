@@ -33,9 +33,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'src/index.html'),
         404: resolve(__dirname, 'src/404.html'),
-        // 모든 정적 페이지들
-        brand: resolve(__dirname, 'src/brand.html'),
-        product: resolve(__dirname, 'src/product.html'),
+        // 옛 /product·/brand는 public/의 이동 페이지(홈으로)라 빌드 입력에 없다
         // 강의 랜딩(이홍규 | Tax × AI Architect)
         taxAiArchitect: resolve(__dirname, 'src/tax-ai-architect.html'),
         // 루담(Dreamer) 약관 — 독립 정적 페이지
